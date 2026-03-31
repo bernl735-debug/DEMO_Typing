@@ -1,0 +1,23 @@
+.container { display: inline-block;}
+
+.text {
+    font-size: 20px;
+    letter-spacing:10px;
+    font-family: 'Anybody', sans-serif;
+    border-right:5px solid red;
+    width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    animation:
+    typing 2s steps(11),
+    cursor .5s  step-end infinite alternate;
+}
+
+@keyframes cursor {
+    50% { border-color: transparent; }
+}
+
+@keyframes typing {
+    from { width:   0%; }
+    to { width: 100%; }
+}
